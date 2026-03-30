@@ -22,8 +22,8 @@ title: dykim
 email: rlaeodb22@naver.com
 description: >- # this means to ignore newlines until "baseurl:"
   반갑습니다.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/jekyll_blog" # the subpath of your site, e.g. /blog
+url: "https://eodbzla.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: jekyllrb
 github_username:  jekyll
 
